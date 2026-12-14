@@ -88,5 +88,12 @@ I'm a computer science student building toward a career in cybersecurity. This r
 | [Nmap: The Basics](tryhackme/nmap-the-basics.md) | Host discovery, port scan types, service and OS detection, timing, and output formats |
 | [Cryptography Basics](tryhackme/cryptography-basics.md) | Key terms, the Caesar cipher, symmetric vs. asymmetric encryption, XOR, and modulo |
 | [Public Key Cryptography Basics](tryhackme/public-key-cryptography-basics.md) | RSA, Diffie-Hellman, SSH keys, digital signatures, certificates, and GPG |
+| [Offensive Security Intro](tryhackme/offensive-security-intro.md) | Finding hidden pages with dirb and exploiting an unprotected admin panel |
+| [Defensive Security Intro](tryhackme/defensive-security-intro.md) | Tracing an attacker by source IP in logs and blocking it at the firewall |
+| [Inside a Computer System](tryhackme/inside-a-computer-system.md) | Core hardware components and how they work together |
+| [Cloud Computing Fundamentals](tryhackme/cloud-computing-fundamentals.md) | IaaS, PaaS, and SaaS, and public, private, and hybrid cloud |
+| [Data Representation](tryhackme/data-representation.md) | Binary, hex, octal, and RGB color |
+| [Putting It All Together](tryhackme/putting-it-all-together.md) | How a web request passes through load balancers, CDNs, WAFs, web servers, and databases |
+| [Become a Defender](tryhackme/become-a-defender.md) | Blue Team basics: visibility, prevention, detection, mitigation, and layered defense |
 
 Room answers and flag values are intentionally left out.
