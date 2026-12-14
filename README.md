@@ -32,6 +32,16 @@ I'm a computer science student building toward a career in cybersecurity. This r
 | [Wireshark vs. tcpdump: Comparing Protocol Analyzers](google-cyber-cert/wireshark-vs-tcpdump-comparison.md) | Venn diagram comparing two network protocol analyzers: Wireshark's GUI, color coding, and deep analysis vs. tcpdump's lightweight command-line capture on servers, and what they share (open source, .pcap files, and filtering) |
 | [Pyramid of Pain: Analyzing a Malicious File with VirusTotal](google-cyber-cert/pyramid-of-pain-virustotal.md) | Investigating a suspicious file hash in VirusTotal: vendor ratio and community score, then placing a hash, a malicious domain, and MITRE ATT&CK TTPs on the Pyramid of Pain |
 | [Phishing Playbook: Escalating a Malicious Attachment Alert](google-cyber-cert/phishing-playbook-alert-ticket.md) | Following a phishing playbook to evaluate alert ticket A-2703: the 5 W's, a sender mismatch, typos, and a verified malicious .exe hash, then escalating the ticket with three supported reasons |
+| [Analyze Your First Packet with Wireshark](google-cyber-cert/analyze-first-packet-wireshark.md) | Reading a packet capture layer by layer and using display filters for IP, MAC, DNS, and web traffic |
+| [Examine Alerts, Logs, and Rules with Suricata](google-cyber-cert/suricata-alerts-logs-rules.md) | Reading a custom rule, triggering it on a capture, and analyzing fast.log and eve.json with jq |
+| [Assign Python Variables](google-cyber-cert/assign-python-variables.md) | Variables, data types with type(), and comparing login attempts to a limit |
+| [Create a Conditional Statement](google-cyber-cert/create-conditional-statement.md) | if, elif, and else with or, and, and in to check systems, approved users, and login hours |
+| [Create Loops](google-cyber-cert/create-loops.md) | for and while loops, break, checking IPs against an allow list, and generating employee IDs |
+| [Define and Call a Function](google-cyber-cert/define-call-function.md) | Writing and calling functions, and joining a username list into one string |
+| [Create More Functions](google-cyber-cert/create-more-functions.md) | sorted(), max(), parameters, return values, and a login ratio alert |
+| [Work with Strings in Python](google-cyber-cert/work-with-strings-in-python.md) | str(), len(), concatenation, indexing, slicing, and .index() on IDs and URLs |
+| [Develop an Algorithm](google-cyber-cert/develop-an-algorithm.md) | A login check that matches approved users to their assigned devices |
+| [Use Regular Expressions to Find Patterns](google-cyber-cert/regular-expressions-find-patterns.md) | Pulling device IDs and IP addresses from logs with re.findall() and flagging suspicious ones |
 
 ## TryHackMe
 
@@ -74,5 +84,9 @@ I'm a computer science student building toward a career in cybersecurity. This r
 | [Networking Core Protocols](tryhackme/networking-core-protocols.md) | DNS, WHOIS, HTTP, FTP, SMTP, POP3, and IMAP: default ports, main commands, and using them by hand over telnet |
 | [Networking Secure Protocols](tryhackme/networking-secure-protocols.md) | TLS, SSH, SFTP/FTPS, and VPNs, plus decrypting captured TLS traffic in Wireshark with a session key log |
 | [Wireshark: The Basics](tryhackme/wireshark-the-basics.md) | Wireshark panes, packet dissection, finding and exporting packets, Expert Info, display filters, and Follow Stream |
+| [Tcpdump: The Basics](tryhackme/tcpdump-the-basics.md) | Capturing, saving, and filtering packets from the command line, including TCP flags |
+| [Nmap: The Basics](tryhackme/nmap-the-basics.md) | Host discovery, port scan types, service and OS detection, timing, and output formats |
+| [Cryptography Basics](tryhackme/cryptography-basics.md) | Key terms, the Caesar cipher, symmetric vs. asymmetric encryption, XOR, and modulo |
+| [Public Key Cryptography Basics](tryhackme/public-key-cryptography-basics.md) | RSA, Diffie-Hellman, SSH keys, digital signatures, certificates, and GPG |
 
 Room answers and flag values are intentionally left out.
