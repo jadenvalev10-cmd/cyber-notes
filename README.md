@@ -42,6 +42,7 @@ I'm a computer science student building toward a career in cybersecurity. This r
 | [Work with Strings in Python](google-cyber-cert/work-with-strings-in-python.md) | str(), len(), concatenation, indexing, slicing, and .index() on IDs and URLs |
 | [Develop an Algorithm](google-cyber-cert/develop-an-algorithm.md) | A login check that matches approved users to their assigned devices |
 | [Use Regular Expressions to Find Patterns](google-cyber-cert/regular-expressions-find-patterns.md) | Pulling device IDs and IP addresses from logs with re.findall() and flagging suspicious ones |
+| [Algorithm for File Updates in Python](google-cyber-cert/algorithm-for-file-updates-python.md) | Opening an allow list with with/open(), reading and splitting it, looping with .remove() to drop IPs on a remove list, and writing the file back with .join() and .write() |
 
 ## TryHackMe
 
