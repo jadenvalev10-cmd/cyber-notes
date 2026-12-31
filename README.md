@@ -20,7 +20,7 @@ If you only read a few:
 
 | Project | What it is |
 | :-- | :-- |
-| [Phishing Triage Helper](projects/phishing-triage-helper.md) | Rates a suspicious email, shows the red flags, and drafts an alert ticket. Made with Google AI Studio |
+| [Phishing Triage Helper](projects/phishing-triage-helper.md) | Rates a suspicious email, shows the red flags, and drafts an alert ticket. Made with Google AI Studio. [Try it](https://phishing-triage-helper.ai.studio/) |
 
 ## Google Cybersecurity Certificate
 
