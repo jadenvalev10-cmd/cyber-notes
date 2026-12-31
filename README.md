@@ -2,9 +2,20 @@
 
 Study notes and write-ups from my path into cybersecurity: hands-on TryHackMe rooms and activities from the Google Cybersecurity Professional Certificate.
 
-I'm a computer science student building toward a career in cybersecurity. This repo tracks what I've learned, room by room and activity by activity. Most entries follow STAR format (Situation, Task, Action, Result).
+I'm a computer science student building toward a career in cybersecurity. I finished the Google Cybersecurity Professional Certificate in December 2026, and CompTIA Security+ is my next goal. This repo tracks what I've learned, room by room and activity by activity. Most entries follow STAR format (Situation, Task, Action, Result).
+
+## Start here
+
+A few entries that show the range of what I've worked on:
+
+- [Algorithm for File Updates in Python](google-cyber-cert/algorithm-for-file-updates-python.md): a script that removes IP addresses from an allow list
+- [Phishing Playbook](google-cyber-cert/phishing-playbook-alert-ticket.md): evaluating an alert ticket and escalating it
+- [Examine Alerts, Logs, and Rules with Suricata](google-cyber-cert/suricata-alerts-logs-rules.md): reading a detection rule and the alerts it triggers
+- [Incident Report Analysis](google-cyber-cert/incident-report-analysis-icmp-flood.md): an ICMP flood worked through the NIST CSF
 
 ## Google Cybersecurity Certificate
+
+Completed December 2026.
 
 | Activity | What it covers |
 | :-- | :-- |
@@ -45,6 +56,7 @@ I'm a computer science student building toward a career in cybersecurity. This r
 | [Import and Parse a Text File](google-cyber-cert/import-parse-text-file.md) | Opening files with with/open() in read, write, and append modes, reading them with .read(), splitting a log into a list with .split(), and building an allow list file |
 | [Create Another Algorithm](google-cyber-cert/create-another-algorithm.md) | Removing IPs on a remove list from an allow list file with a for loop and .remove(), writing it back with .join() and .write(), and wrapping it in update_file() |
 | [Algorithm for File Updates in Python](google-cyber-cert/algorithm-for-file-updates-python.md) | Opening an allow list with with/open(), reading and splitting it, looping with .remove() to drop IPs on a remove list, and writing the file back with .join() and .write() |
+| [Security Organization Worksheet](google-cyber-cert/security-organization-worksheet.md) | Comparing CSA, ISC2, and OWASP against my interests in cloud security, incident response, and AI security |
 
 ## TryHackMe
 
