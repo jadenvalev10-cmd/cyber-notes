@@ -1,12 +1,16 @@
-# TryHackMe: Database SQL Basics
+# Database SQL Basics
 
-Pre Security path, Software Basics module. September 2026.
+TryHackMe, Pre Security > Software Basics. September 2026.
 
-**Situation:** Learn how computers store information in databases and how SQL is used to query it, using a café-orders example on a lab VM.
+## Situation
 
-**Task:** Understand how tables are organised, then write basic SQL queries to show, filter, and sort data.
+Learn how computers store information in databases and how SQL is used to query it, using a café-orders example on a lab VM.
 
-**Action:**
+## Task
+
+Understand how tables are organised, then write basic SQL queries to show, filter, and sort data.
+
+## Action
 
 - Task 2, tables: a table organises café orders into rows (individual orders) and columns (the fields describing each order).
 - Task 3, SQL queries:
@@ -16,8 +20,10 @@ Pre Security path, Software Basics module. September 2026.
   - `ORDER BY` sorts the results.
 - Closing reflection: what could happen if someone could change or remove orders without permission. This ties databases to access control.
 
-**Result:** Completed the room and can read and write basic SELECT queries.
+## Result
 
-**Key terms**
+Completed the room and can read and write basic SELECT queries.
+
+## Key terms
 
 database, table, row, column, SQL, query, SELECT, FROM, WHERE, ORDER BY, filter, sort

@@ -1,6 +1,6 @@
 # Nmap: The Basics
 
-TryHackMe, Cyber Security 101 > Networking | Completed 2026-11-18
+TryHackMe, Cyber Security 101 > Networking | 2026-11-18
 
 ## Situation
 

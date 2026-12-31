@@ -1,4 +1,6 @@
-# Linux Shells (TryHackMe, Cyber Security 101 > Command Line)
+# Linux Shells
+
+TryHackMe, Cyber Security 101 > Command Line
 
 ## Situation
 
@@ -28,7 +30,7 @@ Learn the basic shell commands, compare the common Linux shells, write bash scri
 
 - echo $SHELL shows the current shell.
 - cat /etc/shells lists the installed shells.
-- Typing a shell’s name (e.g. zsh) switches to it. chsh -s `<path>` changes the default permanently.
+- Typing a shell's name (e.g. zsh) switches to it. chsh -s `<path>` changes the default permanently.
 - Bash:
   - Default on most distros.
   - Has tab completion and a history file. history lists previous commands, and the arrow keys recall them.
@@ -49,7 +51,7 @@ Learn the basic shell commands, compare the common Linux shells, write bash scri
 - Variables:
   - echo prints text.
   - read name stores user input in a variable, used later as $name.
-- Made the script executable with chmod +x script.sh, then ran it with ./script.sh. The ./ is needed because the current directory isn’t in PATH, so the shell wouldn’t find the script otherwise.
+- Made the script executable with chmod +x script.sh, then ran it with ./script.sh. The ./ is needed because the current directory isn't in PATH, so the shell wouldn't find the script otherwise.
 - Loops: for i in {1..10}; do ... done repeats the code for each value. do and done mark the start and end.
 - Conditionals: if ... then ... else ... fi runs code only when a condition is true. Example: ask for a name and show a secret only if it matches the authorized user.
 - Comments start with # and make scripts easier to read later.
@@ -58,7 +60,7 @@ Learn the basic shell commands, compare the common Linux shells, write bash scri
 
 - Combined variables, a loop and conditionals into one script that acts as a bank locker check.
 - A for loop runs three times. An if / elif / else inside it picks which prompt to show (name, company, PIN) and stores each answer in a variable.
-- After the loop, a final if compares all three answers to the allowed values. A full match grants access, and anything else prints “Authentication Denied”.
+- After the loop, a final if compares all three answers to the allowed values. A full match grants access, and anything else prints "Authentication Denied".
 
 ### Task 6: Practical exercise
 
@@ -71,7 +73,7 @@ Learn the basic shell commands, compare the common Linux shells, write bash scri
 
 ## Result
 
-I can now navigate and inspect files with core shell commands, compare bash, fish and zsh, and write and run bash scripts using variables, loops and conditionals. In the practical I debugged a script by finding the whitespace error in its quotes and used grep context flags to read the matching log entry. Next in the module is the Linux command line.
+I can navigate and inspect files with core shell commands, compare bash, fish and zsh, and write and run bash scripts using variables, loops and conditionals. In the practical I debugged a script by finding the whitespace error in its quotes and used grep context flags to read the matching log entry. Next in the module is the Linux command line.
 
 ## Key terms
 

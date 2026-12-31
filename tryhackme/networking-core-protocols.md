@@ -1,6 +1,6 @@
 # Networking Core Protocols
 
-Path: Cyber Security 101 > Networking (room 3 of 4)
+TryHackMe, Cyber Security 101 > Networking (room 3 of 4)
 
 ## Situation
 
@@ -31,9 +31,9 @@ Learn what each core protocol does, what its default port is, and what its main 
 ### Task 3: WHOIS
 
 - Whoever registers a domain is allowed to set its DNS records. Registration is paid yearly and needs accurate contact info for the registrant.
-- That info is public through WHOIS records. WHOIS is not an acronym, it is pronounced “who is”.
-- Privacy services can replace the registrant’s details with the proxy company’s, so the real owner is hidden.
-- Used the whois command on Linux (and the idea of online lookups) to read a record. A record shows registrar, creation date, last updated date, expiry date, and registrant name, org, address, phone and email (or the privacy proxy’s info).
+- That info is public through WHOIS records. WHOIS is not an acronym, it is pronounced "who is".
+- Privacy services can replace the registrant's details with the proxy company's, so the real owner is hidden.
+- Used the whois command on Linux (and the idea of online lookups) to read a record. A record shows registrar, creation date, last updated date, expiry date, and registrant name, org, address, phone and email (or the privacy proxy's info).
 - Looked up the creation dates of two well-known domains.
 
 ### Task 4: HTTP(S)
@@ -68,7 +68,7 @@ Learn what each core protocol does, what its default port is, and what its main 
   - MAIL FROM: sender address
   - RCPT TO: recipient address
   - DATA: the message contents are coming
-  - a single “.” on a line by itself: end of the message
+  - a single "." on a line by itself: end of the message
 - Default port is TCP 25.
 - Sent an email over telnet to port 25 by typing each command myself. Cumbersome, but it shows exactly what an email client does under the hood.
 
@@ -101,11 +101,11 @@ Learn what each core protocol does, what its default port is, and what its main 
 
 ### Task 9: Conclusion
 
-- Reviewed the default port table (below). The room’s main point was understanding how a protocol works behind the graphical interface.
+- Reviewed the default port table (below). The room's main point was understanding how a protocol works behind the graphical interface.
 
 ## Result
 
-I finished all nine tasks. I can now describe what each of these protocols does and recognize its default port and main commands. I also got hands-on practice speaking HTTP, FTP, SMTP, POP3 and IMAP by hand over telnet and the ftp client, and I saw in Wireshark that FTP, POP3 and the others send credentials and content in clear text. That sets up the next room, Networking Secure Protocols, which covers securing these.
+I finished all nine tasks. I can describe what each of these protocols does and recognize its default port and main commands. I also got hands-on practice speaking HTTP, FTP, SMTP, POP3 and IMAP by hand over telnet and the ftp client, and I saw in Wireshark that FTP, POP3 and the others send credentials and content in clear text. That sets up the next room, Networking Secure Protocols, which covers securing these.
 
 ## Key terms and ports
 
@@ -113,7 +113,7 @@ I finished all nine tasks. I can now describe what each of these protocols does 
 - WHOIS: public domain registration records; privacy services hide registrant info
 - HTTP: TCP 80; HTTPS: TCP 443; also 8080 and 8443; methods GET, POST, PUT, DELETE
 - FTP: TCP 21 for control, separate connection for data; USER, PASS, RETR, STOR
-- SMTP: TCP 25; HELO/EHLO, MAIL FROM, RCPT TO, DATA, “.”
+- SMTP: TCP 25; HELO/EHLO, MAIL FROM, RCPT TO, DATA, "."
 - POP3: TCP 110; USER, PASS, STAT, LIST, RETR, DELE, QUIT
 - IMAP: TCP 143; LOGIN, SELECT, FETCH, MOVE, COPY, LOGOUT
 - TELNET: TCP 23 (from the previous room)

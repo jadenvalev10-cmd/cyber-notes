@@ -1,6 +1,6 @@
 # Offensive Security Intro
 
-TryHackMe
+TryHackMe room
 
 ## Situation
 
@@ -18,4 +18,4 @@ Find hidden pages on a mock bank site and see what weak access control allows.
 
 ## Result
 
-A good first look at how an unlinked admin panel with no real access control becomes a wide-open door.
+A good first look at what happens when an admin page is hidden but not actually protected.

@@ -1,6 +1,6 @@
 # Become a Defender
 
-TryHackMe, Pre Security > Attacks and Defenses | Easy
+TryHackMe, Pre Security > Attacks and Defenses
 
 ## Situation
 

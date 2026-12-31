@@ -1,12 +1,16 @@
-# TryHackMe: Windows PowerShell
+# Windows PowerShell
 
-Cyber Security 101 path, Command Line module. November 2026.
+TryHackMe, Cyber Security 101 > Command Line. November 2026.
 
-Situation: Easy room (about 60 minutes) and the second room in the Command Line module, after Windows Command Line. I connected to the target Windows machine over SSH from the AttackBox, landed in a normal Command Prompt, and launched PowerShell from there.
+## Situation
 
-Task: Learn what PowerShell is, how its cmdlets are named, and how to use them to move around the file system, filter data, and collect system and network information.
+Easy room and the second room in the Command Line module, after Windows Command Line. I connected to the target Windows machine over SSH from the AttackBox, landed in a normal Command Prompt, and launched PowerShell from there.
 
-Action:
+## Task
+
+Learn what PowerShell is, how its cmdlets are named, and how to use them to move around the file system, filter data, and collect system and network information.
+
+## Action
 
 - **What PowerShell is:** a task automation tool from Microsoft that combines a shell, a scripting language, and a configuration framework, built on .NET. It was released in 2006, and PowerShell Core (2016) made it open source and cross-platform. The big difference from older shells is that it is object-oriented: objects have properties and methods, and piping passes whole objects instead of plain text, so there is no text parsing.
 - **Launching it:** from Command Prompt by typing `powershell` (what I did), or from the Start menu, Win + R, the File Explorer address bar, or Task Manager's Run new task.
@@ -18,8 +22,10 @@ Action:
 - **Scripting:** scripts automate repetitive work for blue team (log analysis, IOC extraction), red team (enumeration, remote execution), and admins (integrity checks, enforcing policy). `Invoke-Command` runs commands on a remote computer with `-ComputerName` and either `-ScriptBlock { ... }` or `-FilePath` for a script.
 - **Hands-on challenge:** I used `Get-LocalUser` to spot an extra enabled account that was hidden among the defaults and read its description. I searched its home folder with `Get-ChildItem -Recurse -Force` (so hidden items show up), read the file I found with `Get-Content`, hashed it with `Get-FileHash` (SHA256 by default), and found a tampered service by piping `Get-Service` into `Where-Object` and matching on `DisplayName`.
 
-Result: Completed the room. I can now navigate and manage files, filter and sort output through the pipeline, and pull system, user, process, service, and network details from PowerShell. The most useful lesson was that a service can be renamed in its display name, so I should search by more than one property when hunting for something suspicious. The next room is Linux Command Line, and I want to practice writing small scripts for repetitive checks.
+## Result
 
-Key terms
+Completed the room. I can navigate and manage files, filter and sort output through the pipeline, and pull system, user, process, service, and network details from PowerShell. The most useful lesson was that a service can be renamed in its display name, so I should search by more than one property when hunting for something suspicious. The next room is Linux Command Line, and I want to practice writing small scripts for repetitive checks.
+
+## Key terms
 
 PowerShell, cmdlet, Verb-Noun, object-oriented, .NET, pipeline, alias, module, PowerShell Gallery, Get-Command, Get-Help, Get-ChildItem, Where-Object, Select-Object, Select-String, Get-LocalUser, Get-Process, Get-Service, Get-NetTCPConnection, Get-FileHash, Alternate Data Stream (ADS), Invoke-Command, ScriptBlock

@@ -20,4 +20,4 @@ Learn decimal, binary, hex and octal, and how RGB color is represented in bits a
 
 ## Result
 
-I understand why hex is the natural shorthand for binary data. This comes up constantly in security work: memory dumps, network captures and encoding.
+I understand why hex is the natural shorthand for binary data. It shows up a lot in security work: memory dumps, network captures and encoding.

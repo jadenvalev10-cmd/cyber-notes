@@ -1,6 +1,6 @@
-# TryHackMe: Data Encoding
+# Data Encoding
 
-Pre Security path, Software Basics module (Easy, ~45 min). Completed.
+TryHackMe, Pre Security > Software Basics.
 
 The room covers how computers encode characters as bits: ASCII, its 8-bit regional extensions (the ISO-8859 series), and Unicode with UTF-8, UTF-16, and UTF-32.
 

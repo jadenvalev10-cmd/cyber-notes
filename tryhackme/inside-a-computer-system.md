@@ -1,6 +1,6 @@
 # Inside a Computer System
 
-TryHackMe
+TryHackMe room
 
 ## Situation
 

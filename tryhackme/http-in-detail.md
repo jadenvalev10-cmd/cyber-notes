@@ -1,12 +1,16 @@
-# TryHackMe: HTTP in Detail
+# HTTP in Detail
 
-Pre Security path, How The Web Works module. September 2026.
+TryHackMe, Pre Security > How The Web Works. September 2026.
 
-**Situation:** Seven-task room on how browsers and web servers communicate, ending with a request emulator.
+## Situation
 
-**Task:** Learn the structure of HTTP and HTTPS (URLs, requests, responses, methods, status codes, headers, cookies) and build correct requests.
+Seven-task room on how browsers and web servers communicate, ending with a request emulator.
 
-**Action:**
+## Task
+
+Learn the structure of HTTP and HTTPS (URLs, requests, responses, methods, status codes, headers, cookies) and build correct requests.
+
+## Action
 
 - Task 1, URLs: HTTP is HyperText Transfer Protocol; HTTPS adds encryption. A URL has a scheme, optional user, host, port (80 for HTTP, 443 for HTTPS), path, query string (after `?`), and fragment (after `#`).
 - Task 2, requests and responses:
@@ -18,8 +22,10 @@ Pre Security path, How The Web Works module. September 2026.
 - Task 6, cookies: HTTP is stateless, so the server sends a Set-Cookie header and the browser returns it in the Cookie header on later requests. Cookies often hold a session ID.
 - Task 7, emulator: built GET, POST, PUT, and DELETE requests with the right path and parameters.
 
-**Result:** Completed all seven tasks. Areas to revisit: request vs response headers, and why cookies are needed given that HTTP is stateless.
+## Result
 
-**Key terms**
+Completed all seven tasks. Areas to revisit: request vs response headers, and why cookies are needed given that HTTP is stateless.
+
+## Key terms
 
 HTTP, HTTPS, URL, scheme, port, query string, fragment, request line, status code, GET, POST, PUT, DELETE, User-Agent, Host, Content-Type, Set-Cookie, Cookie, stateless, session ID

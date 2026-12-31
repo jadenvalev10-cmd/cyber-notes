@@ -1,6 +1,6 @@
 # Defensive Security Intro
 
-TryHackMe, Scenario 2
+TryHackMe room
 
 ## Situation
 
@@ -16,4 +16,4 @@ Traced the attack back to the threat actor's source IP address using the logs, t
 
 ## Result
 
-The attacker was contained before compromising the system. Log-based attribution plus IP blocking is an effective first line of defense.
+The attacker was contained before compromising the system. The logs showed where the attack came from, and blocking that IP stopped it.

@@ -1,6 +1,6 @@
 # Networking Essentials
 
-Path: Cyber Security 101 > Networking (room 2 of 4) | Easy | ~60 min | 7 tasks
+TryHackMe, Cyber Security 101 > Networking (room 2 of 4)
 
 ## Situation
 
@@ -81,7 +81,7 @@ Learn and explain DHCP, ARP, ICMP (ping and traceroute), routing protocols, and 
 
 ## Result
 
-I can now follow how a device joins a network end to end: DHCP gives it an IP, gateway, and DNS server; ARP resolves the MAC addresses of its neighbours; ping and traceroute (ICMP) test and map the path; routing protocols decide how packets cross networks; and NAT lets a whole network share one public IP. I can also read the matching tshark and tcpdump output. Next room: Networking Core Protocols.
+I can follow how a device joins a network end to end: DHCP gives it an IP, gateway, and DNS server; ARP resolves the MAC addresses of its neighbours; ping and traceroute (ICMP) test and map the path; routing protocols decide how packets cross networks; and NAT lets a whole network share one public IP. I can also read the matching tshark and tcpdump output. Next room: Networking Core Protocols.
 
 ## Key terms
 

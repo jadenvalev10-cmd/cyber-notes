@@ -1,7 +1,7 @@
 # TryHackMe
 
-Notes from completed TryHackMe rooms, mostly from the Pre Security learning path. Most entries use STAR format (Situation, Task, Action, Result).
+Notes from the TryHackMe rooms I've finished, mostly from the Pre Security and Cyber Security 101 paths.
 
-Room answers and flag values are intentionally left out, in line with TryHackMe's request that write-ups not give away answers.
+I leave out answers and flags, since TryHackMe asks people not to give them away.
 
-See the [main README](../README.md) for an index of rooms.
+The [main README](../README.md) has the full list.

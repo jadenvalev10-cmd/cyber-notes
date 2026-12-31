@@ -1,12 +1,16 @@
-# TryHackMe: OSI Model
+# OSI Model
 
-Pre Security path, Network Fundamentals module. September 2026.
+TryHackMe, Pre Security > Network Fundamentals. September 2026.
 
-**Situation:** Room covering the seven-layer OSI (Open Systems Interconnection) model across nine tasks and a practical.
+## Situation
 
-**Task:** Learn each layer's role, key terms, and protocols, then apply the order of the layers in a practical game.
+Room covering the seven-layer OSI (Open Systems Interconnection) model across nine tasks and a practical.
 
-**Action:**
+## Task
+
+Learn each layer's role, key terms, and protocols, then apply the order of the layers in a practical game.
+
+## Action
 
 - Task 1, overview: seven layers and encapsulation.
 - Task 2, Layer 1 (Physical): hardware, binary signals, Ethernet cables.
@@ -18,8 +22,10 @@ Pre Security path, Network Fundamentals module. September 2026.
 - Task 8, Layer 7 (Application): user-facing applications and services such as DNS.
 - Task 9, practical: a dungeon-escape game that requires putting the layers in the correct order.
 
-**Result:** Completed the room and can name the seven layers in order and what each does.
+## Result
 
-**Key terms**
+Completed the room and can name the seven layers in order and what each does.
+
+## Key terms
 
 OSI model, encapsulation, Physical, Data Link, Network, Transport, Session, Presentation, Application, MAC address, NIC, IP address, routing, OSPF, RIP, TCP, UDP, handshake, encryption, HTTPS, DNS

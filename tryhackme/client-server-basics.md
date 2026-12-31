@@ -1,6 +1,6 @@
-# TryHackMe: Client-Server Basics
+# Client-Server Basics
 
-Completed 100% (all 4 tasks).
+TryHackMe room
 
 The room covers the client-server model, DNS, client, server, port, protocol, and network (at a surface level), plus HTTP basics.
 

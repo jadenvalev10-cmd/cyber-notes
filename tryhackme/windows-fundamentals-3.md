@@ -1,12 +1,16 @@
-# TryHackMe: Windows Fundamentals 3
+# Windows Fundamentals 3
 
-Cyber Security 101 path, Windows and AD Fundamentals module. October 2026.
+TryHackMe, Cyber Security 101 > Windows and AD Fundamentals. October 2026.
 
-Situation: Final room of the Windows Fundamentals series. It covers the security features built into Windows.
+## Situation
 
-Task: Learn how Windows Update, Windows Security, Defender, the firewall, SmartScreen, core isolation, BitLocker, and Volume Shadow Copy work to protect a system.
+Final room of the Windows Fundamentals series. It covers the security features built into Windows.
 
-Action:
+## Task
+
+Learn how Windows Update, Windows Security, Defender, the firewall, SmartScreen, core isolation, BitLocker, and Volume Shadow Copy work to protect a system.
+
+## Action
 
 - **Windows Update:** patches are released on Patch Tuesday (the second Tuesday of the month). Updates can be postponed but not ignored forever.
 - **Windows Security:** has four protection areas, and status icons are green (good), yellow (action recommended), or red (action needed).
@@ -18,8 +22,10 @@ Action:
 - **Volume Shadow Copy:** keeps backup snapshots in System Volume Information. Malware often deletes them to stop ransomware recovery.
 - **Living Off The Land:** attackers use tools already on the system to avoid detection.
 
-Result: Reached 90%. I left the question about Defender update history to check on the VM directly. I can now explain what each built-in protection does and why attackers target things like shadow copies.
+## Result
 
-Key terms
+Reached 90%. I left the question about Defender update history to check on the VM directly. I can explain what each built-in protection does and why attackers target things like shadow copies.
+
+## Key terms
 
 Patch Tuesday, Windows Security, Defender, controlled folder access, firewall profiles (Domain, Private, Public), SmartScreen, exploit protection, core isolation, Memory Integrity, TPM, BitLocker, Volume Shadow Copy, Living Off The Land

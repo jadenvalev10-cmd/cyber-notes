@@ -1,6 +1,6 @@
 # Cryptography Basics
 
-TryHackMe, Cyber Security 101 > Cryptography | Easy | Room 1 of 3
+TryHackMe, Cyber Security 101 > Cryptography | Room 1 of 3
 
 ## Situation
 

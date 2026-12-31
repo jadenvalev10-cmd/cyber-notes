@@ -1,8 +1,10 @@
-# Networking Concepts (Cyber Security 101 > Networking, Easy, 60 min, 8 tasks)
+# Networking Concepts
+
+TryHackMe, Cyber Security 101 > Networking
 
 ## Situation
 
-This is the first of four rooms in the Networking module. It covers the two models used to describe how data moves across a network (ISO OSI and TCP/IP), how IP addressing and transport protocols work, and how to connect to an open TCP port from the command line. I needed this to understand terms like “layer 3 switch” and “layer 7 firewall” and to read network traffic later.
+This is the first of four rooms in the Networking module. It covers the two models used to describe how data moves across a network (ISO OSI and TCP/IP), how IP addressing and transport protocols work, and how to connect to an open TCP port from the command line. I needed this to understand terms like "layer 3 switch" and "layer 7 firewall" and to read network traffic later.
 
 ## Task
 
@@ -11,7 +13,7 @@ Learn the OSI and TCP/IP layers, IP addressing and subnets, UDP vs TCP, and enca
 ## Action
 
 - Task 1 (Introduction): Read the learning objectives and the room series order: Networking Concepts, Networking Essentials, Networking Core Protocols, Networking Secure Protocols.
-- Task 2 (OSI Model): Learned the seven layers from bottom to top, with the mnemonic “Please Do Not Throw Spinach Pizza Away.”
+- Task 2 (OSI Model): Learned the seven layers from bottom to top, with the mnemonic "Please Do Not Throw Spinach Pizza Away."
   - Layer 1, Physical: the medium and the 0s and 1s, sent as electrical, optical, or wireless signals (Ethernet cable, fibre, WiFi bands 2.4, 5, and 6 GHz).
   - Layer 2, Data Link: communication between nodes on the same network segment (Ethernet 802.3, WiFi 802.11). It uses 6-byte MAC addresses written in hex, where the first 3 bytes identify the vendor. Each frame carries a destination and a source MAC.
   - Layer 3, Network: logical addressing and routing between different networks (IP, ICMP, IPSec).
@@ -43,7 +45,7 @@ Learn the OSI and TCP/IP layers, IP addressing and subnets, UDP vs TCP, and enca
   - Each layer wraps the data from the layer above with its own header (and a trailer at the link layer). This lets each layer focus on its own job.
   - Application data becomes a TCP segment or UDP datagram at the transport layer, then an IP packet at the network layer, then a frame at the data link layer.
   - The receiver reverses the process until the application data comes out.
-  - Walked through the “life of a packet” for a web search: HTTPS request, TCP handshake, IP adds source and destination IPs, link layer adds MACs, and each router strips and rebuilds the link layer header while forwarding.
+  - Walked through the "life of a packet" for a web search: HTTPS request, TCP handshake, IP adds source and destination IPs, link layer adds MACs, and each router strips and rebuilds the link layer header while forwarding.
 - Task 7 (Telnet):
   - Deployed the target machine and the AttackBox, then connected to services with telnet MACHINE_IP PORT.
   - Telnet is a remote terminal protocol that sends everything, including passwords, in clear text, which is why SSH replaced it.
@@ -56,7 +58,7 @@ Learn the OSI and TCP/IP layers, IP addressing and subnets, UDP vs TCP, and enca
 
 ## Result
 
-Completed the room at 100%. I can name all seven OSI layers with their functions and example protocols, map them to the four TCP/IP layers, and explain how encapsulation turns data into segments, packets, and frames. I can identify private vs public IPs and invalid IPs, and explain UDP vs TCP including the handshake. I also used Telnet to talk to a service directly and make a raw HTTP request, which showed that web traffic is just text over TCP port 80.
+I can name all seven OSI layers with their functions and example protocols, map them to the four TCP/IP layers, and explain how encapsulation turns data into segments, packets, and frames. I can identify private vs public IPs and invalid IPs, and explain UDP vs TCP including the handshake. I also used Telnet to talk to a service directly and make a raw HTTP request, which showed that web traffic is just text over TCP port 80.
 
 ## Key terms
 

@@ -1,12 +1,16 @@
-# TryHackMe: Intro to LAN
+# Intro to LAN
 
-Pre Security path, Network Fundamentals module. September 2026.
+TryHackMe, Pre Security > Network Fundamentals. September 2026.
 
-**Situation:** Room on LAN technologies and designs, with a video and an interactive topologies lab.
+## Situation
 
-**Task:** Learn the main LAN topologies and their trade-offs, the roles of switches and routers, subnetting, ARP, and DHCP.
+Room on LAN technologies and designs, with a video and an interactive topologies lab.
 
-**Action:**
+## Task
+
+Learn the main LAN topologies and their trade-offs, the roles of switches and routers, subnetting, ARP, and DHCP.
+
+## Action
 
 - Task 1, topologies:
   - Star: every device cabled to a central switch. Scalable and reliable, but costlier, and the central device is a single point of failure.
@@ -18,8 +22,10 @@ Pre Security path, Network Fundamentals module. September 2026.
 - Task 3, ARP: maps an IP address to a MAC address using an ARP cache. A device broadcasts an ARP Request ("who owns this IP?") and the owner answers with an ARP Reply containing its MAC address.
 - Task 4, DHCP: automatic IP assignment in four steps: Discover, Offer, Request, ACK.
 
-**Result:** Completed the room.
+## Result
 
-**Key terms**
+Completed the room.
+
+## Key terms
 
 LAN, topology, star, bus, ring, switch, hub, router, subnetting, subnet mask, network address, host address, default gateway, ARP, ARP cache, DHCP, DHCP Discover / Offer / Request / ACK

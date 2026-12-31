@@ -1,12 +1,18 @@
-# TryHackMe: Computer Types
+# Computer Types
 
-Completed.
+TryHackMe room
 
-**Situation:** Needed to understand the different types of computers interacted with day to day, both direct (laptops, phones) and indirect (servers, embedded systems).
+## Situation
 
-**Task:** Identify and distinguish between the different computer types and explain what makes each one suited to its purpose.
+Needed to understand the different types of computers interacted with day to day, both direct (laptops, phones) and indirect (servers, embedded systems).
 
-**Action:** Sorted computers into two groups.
+## Task
+
+Identify and distinguish between the different computer types and explain what makes each one suited to its purpose.
+
+## Action
+
+Sorted computers into two groups.
 
 - **Direct-use devices:**
   - Laptop: portable everyday computing
@@ -19,4 +25,6 @@ Completed.
   - IoT device: single-purpose and network-connected (thermostat, smart doorbell, fitness tracker)
   - Embedded computer: built into another device (coffee maker controller, automatic door sensor, lamp dimmer chip)
 
-**Result:** A framework for sorting any computer by purpose and design tradeoffs. Direct-interaction devices are built for flexibility; background devices are built to do one job reliably without a screen.
+## Result
+
+A framework for sorting any computer by purpose and design tradeoffs. Direct-interaction devices are built for flexibility; background devices are built to do one job reliably without a screen.

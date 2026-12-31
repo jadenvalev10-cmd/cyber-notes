@@ -1,6 +1,6 @@
 # Cloud Computing Fundamentals
 
-TryHackMe
+TryHackMe room
 
 ## Situation
 

@@ -1,6 +1,6 @@
 # Wireshark: The Basics
 
-Path: Cyber Security 101 > Networking
+TryHackMe, Cyber Security 101 > Networking
 
 ## Situation
 

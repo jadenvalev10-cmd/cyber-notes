@@ -1,6 +1,6 @@
 # Tcpdump: The Basics
 
-TryHackMe, Cyber Security 101 > Networking | Easy | Completed 2026-11-17
+TryHackMe, Cyber Security 101 > Networking | 2026-11-17
 
 ## Situation
 
