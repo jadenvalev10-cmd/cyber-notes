@@ -10,10 +10,17 @@ The companies and incidents in the certificate activities are practice scenarios
 
 If you only read a few:
 
+- [Phishing Triage Helper](projects/phishing-triage-helper.md): an app I made with AI that sorts suspicious emails, and the bugs testing turned up
 - [Algorithm for File Updates in Python](google-cyber-cert/algorithm-for-file-updates-python.md): a script that removes IP addresses from an allow list
 - [Phishing Playbook](google-cyber-cert/phishing-playbook-alert-ticket.md): evaluating an alert ticket and escalating it
 - [Examine Alerts, Logs, and Rules with Suricata](google-cyber-cert/suricata-alerts-logs-rules.md): reading a detection rule and the alerts it triggers
 - [Incident Report Analysis](google-cyber-cert/incident-report-analysis-icmp-flood.md): an ICMP flood worked through the NIST CSF
+
+## Projects
+
+| Project | What it is |
+| :-- | :-- |
+| [Phishing Triage Helper](projects/phishing-triage-helper.md) | Rates a suspicious email, shows the red flags, and drafts an alert ticket. Made with Google AI Studio |
 
 ## Google Cybersecurity Certificate
 
