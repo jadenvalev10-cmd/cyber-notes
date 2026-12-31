@@ -1,6 +1,6 @@
 # Parking Lot USB Exercise
 
-Google Cybersecurity Certificate activity
+Practice activity from the Google Cybersecurity Certificate
 
 ## Situation
 

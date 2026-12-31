@@ -1,10 +1,10 @@
 # Examine Alerts, Logs, and Rules with Suricata
 
-Google Cybersecurity Certificate activity, 2026-11-28
+Practice activity from the Google Cybersecurity Certificate, 2026-11-28
 
 ## Situation
 
-I was a security analyst monitoring traffic on my employer's network. I had a Linux shell, a packet capture (sample.pcap) and a rules file (custom.rules) to use with Suricata, an open-source IDS, IPS and network analysis tool.
+In this lab I played a security analyst monitoring a company network. I had a Linux shell, a packet capture (sample.pcap) and a rules file (custom.rules) to use with Suricata, an open-source IDS, IPS and network analysis tool.
 
 ## Task
 

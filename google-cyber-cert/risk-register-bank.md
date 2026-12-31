@@ -1,10 +1,10 @@
 # Risk Register: Commercial Bank
 
-Google Cybersecurity Certificate activity
+Practice activity from the Google Cybersecurity Certificate
 
 ## Situation
 
-I joined a cybersecurity team at a commercial bank that was running a risk assessment. The bank is in a coastal area with low crime, has 100 on-premise and 20 remote employees, 2,000 individual accounts and 200 commercial accounts, and strict financial regulations. The team kept a risk register, a central record of risks to the bank's assets, and wanted help prioritizing the risks to the bank's funds.
+In this scenario I joined a cybersecurity team at a commercial bank that was running a risk assessment. The bank is in a coastal area with low crime, has 100 on-premise and 20 remote employees, 2,000 individual accounts and 200 commercial accounts, and strict financial regulations. The team kept a risk register, a central record of risks to the bank's assets, and wanted help prioritizing the risks to the bank's funds.
 
 ## Task
 

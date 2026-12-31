@@ -1,10 +1,10 @@
 # Wireshark vs. tcpdump: Comparing Network Protocol Analyzers
 
-Google Cybersecurity Certificate activity
+Practice activity from the Google Cybersecurity Certificate
 
 ## Situation
 
-As a cybersecurity analyst, I was asked to research how two network protocol analyzers, Wireshark and tcpdump, are alike and different. A network protocol analyzer (also called a packet sniffer) captures and analyzes the traffic on a network so analysts can see how data is flowing.
+The activity asked me to research how two network protocol analyzers, Wireshark and tcpdump, are alike and different. A network protocol analyzer (also called a packet sniffer) captures and analyzes the traffic on a network so analysts can see how data is flowing.
 
 ## Task
 
@@ -20,7 +20,7 @@ Research both tools and fill out a Venn diagram with at least two differences fo
 
 ## Result
 
-I completed the Venn diagram with three points for each tool and three similarities. The takeaway is that the two tools work well together: tcpdump is the quick way to capture traffic on a server with no GUI, and Wireshark is where I can open that .pcap file and dig into it.
+I completed the Venn diagram with three points for each tool and three similarities. The two tools work well together: tcpdump is the quick way to capture traffic on a server with no GUI, and Wireshark is where I can open that .pcap file and dig into it.
 
 ## Key terms
 

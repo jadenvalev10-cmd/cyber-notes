@@ -1,6 +1,6 @@
 # Develop an Algorithm (Python Login Check)
 
-Google Cybersecurity Certificate activity (Automate Cybersecurity Tasks with Python), 2026-12-10
+Practice activity from the Google Cybersecurity Certificate (Automate Cybersecurity Tasks with Python), 2026-12-10
 
 ## Situation
 

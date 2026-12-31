@@ -1,10 +1,10 @@
 # Complete a SQL Join
 
-Google Cybersecurity Certificate activity
+Practice activity from the Google Cybersecurity Certificate
 
 ## Situation
 
-I was a security analyst working with the `organization` database in MariaDB. The data I needed was split across three tables: `machines`, `employees`, and `log_in_attempts`. To investigate, I had to combine them.
+In this lab I worked with the `organization` database in MariaDB. The data I needed was split across three tables: `machines`, `employees`, and `log_in_attempts`. To investigate, I had to combine them.
 
 ## Task
 

@@ -1,10 +1,10 @@
 # Apply More Filters in SQL
 
-Google Cybersecurity Certificate activity
+Practice activity from the Google Cybersecurity Certificate
 
 ## Situation
 
-I was a security analyst looking through the `log_in_attempts` table in the `organization` database (MariaDB). I needed to narrow the login records down by date, time, and event ID to investigate suspicious activity.
+In this lab I looked through the `log_in_attempts` table in the `organization` database (MariaDB). I needed to narrow the login records down by date, time, and event ID to investigate suspicious activity.
 
 ## Task
 
@@ -22,7 +22,7 @@ Use comparison operators and `BETWEEN` to filter login attempts by date, by time
 
 ## Result
 
-I could filter the login data by date, time, and number ranges. Combining these filters lets me zero in on activity outside normal hours or around a specific event.
+I could filter the login data by date, time, and number ranges. Combining these filters lets me focus on activity outside normal hours or around a specific event.
 
 ## Key terms
 

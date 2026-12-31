@@ -1,6 +1,6 @@
 # Incident Handler's Journal: Ransomware at a Health Care Clinic
 
-Google Cybersecurity Certificate activity. This is my first entry in an incident handler's journal. I documented a ransomware attack using the 5 W's.
+Practice activity from the Google Cybersecurity Certificate. This is my first entry in an incident handler's journal. I documented a ransomware attack using the 5 W's.
 
 ## Situation
 
@@ -36,7 +36,7 @@ Additional notes: The clinic shut down its systems and reported the incident, wh
 
 ## Result
 
-I finished my first journal entry covering all of the 5 W's. The main takeaway is that one phishing attachment was enough to get ransomware onto a clinic's network and shut down operations. Offline backups and user training are the main defenses.
+I finished my first journal entry covering all of the 5 W's. One phishing attachment was enough to get ransomware onto a clinic's network and shut down operations. Offline backups and user training are the main defenses.
 
 ## Key terms
 

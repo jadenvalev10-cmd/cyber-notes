@@ -1,10 +1,10 @@
 # Perform a SQL Query
 
-Google Cybersecurity Certificate activity
+Practice activity from the Google Cybersecurity Certificate
 
 ## Situation
 
-I was a security analyst looking through an organization's data in a MariaDB database called `organization`. It had a `machines` table and a `log_in_attempts` table. I needed to pull records out of them to look for anything suspicious in the login activity.
+In this lab I looked through an organization's data in a MariaDB database called `organization`. It had a `machines` table and a `log_in_attempts` table. I needed to pull records out of them to look for anything suspicious in the login activity.
 
 ## Task
 

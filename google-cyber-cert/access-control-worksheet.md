@@ -1,6 +1,6 @@
 # Access Control Worksheet: Payroll Incident
 
-Google Cybersecurity Certificate activity
+Practice activity from the Google Cybersecurity Certificate
 
 ## Situation
 

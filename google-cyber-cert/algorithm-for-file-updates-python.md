@@ -1,10 +1,10 @@
 # Algorithm for File Updates in Python
 
-Google Cybersecurity Certificate portfolio activity (Automate Cybersecurity Tasks with Python), 2026-12-15
+Practice portfolio activity from the Google Cybersecurity Certificate (Automate Cybersecurity Tasks with Python), 2026-12-15
 
 ## Project description
 
-I work as a security professional at a health care company, where I maintain a file listing the IP addresses allowed to sign in to a restricted subnetwork that holds patient records. When an employee should no longer have access, their IP address has to be taken off that allow list. I wrote a Python algorithm that opens the allow list file, checks it against a remove list of IP addresses, and deletes any matches. It then saves the updated list back to the file, so access to patient information stays limited to the right people.
+In this scenario I'm a security professional at a health care company, and I look after the file of IP addresses allowed to sign in to a restricted subnetwork that holds patient records. When an employee should no longer have access, their IP address has to be taken off that allow list. I wrote a Python algorithm that opens the allow list file, checks it against a remove list of IP addresses, and deletes any matches. It then saves the updated list back to the file, so access to patient information stays limited to the right people.
 
 ## Open the file that contains the allow list
 

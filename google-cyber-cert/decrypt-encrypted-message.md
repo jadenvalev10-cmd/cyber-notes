@@ -1,10 +1,10 @@
 # Decrypt an Encrypted Message
 
-Google Cybersecurity Certificate activity
+Practice activity from the Google Cybersecurity Certificate
 
 ## Situation
 
-I was working as a security analyst in a Linux lab environment where every file in my home directory had been encrypted. I started as the user analyst in /home/analyst, which held two files (Q1.encrypted and README.txt) and a subdirectory called caesar. To get my data back, I had to find a hidden file, break the Caesar cipher protecting it, and use what it revealed to decrypt the main data file.
+In this Linux lab, every file in my home directory had been encrypted. I started as the user analyst in /home/analyst, which held two files (Q1.encrypted and README.txt) and a subdirectory called caesar. To get my data back, I had to find a hidden file, break the Caesar cipher protecting it, and use what it revealed to decrypt the main data file.
 
 ## Task
 
@@ -21,7 +21,7 @@ Use Linux commands to explore the directory, find a hidden file, decrypt the Cae
 
 ## Result
 
-I recovered the data and read the hidden message. The lab showed two layers of protection: a weak, old Caesar cipher that I could break just by reversing the shift, and a much stronger AES-256 symmetric encryption that only opened once I had the correct password. It also reinforced that hidden files are easy to find with ls -a, so hiding something is not the same as securing it.
+I recovered the data and read the hidden message. The lab showed two layers of protection: a weak, old Caesar cipher that I could break just by reversing the shift, and a much stronger AES-256 symmetric encryption that only opened once I had the correct password. Hidden files are also easy to find with `ls -a`, so hiding something is not the same as securing it.
 
 ## Key terms
 

@@ -1,10 +1,10 @@
 # Phishing Playbook: Escalating a Malicious Attachment Alert
 
-Google Cybersecurity Certificate activity
+Practice activity from the Google Cybersecurity Certificate
 
 ## Situation
 
-I'm a level one SOC analyst at a financial services company. A phishing alert (ticket A-2703, severity Medium) came in saying an employee may have opened a malicious email and its attachment. The email was sent on July 20, 2022 at 09:30:14 AM to the HR mailbox from "Def Communications" <76tguyhh6tgftrt7tg.su> (114.114.114.114), with an attachment named bfsvc.exe. I had already verified the attachment's SHA256 hash as malicious in the Pyramid of Pain activity: 54e6ea47eb04634d3e87fd7787e2136ccfbcc80ade34f246a12cf93bab527f6b.
+In this scenario I play a level one SOC analyst at a financial services company. A phishing alert (ticket A-2703, severity Medium) came in saying an employee may have opened a malicious email and its attachment. The email was sent on July 20, 2022 at 09:30:14 AM to the HR mailbox from "Def Communications" <76tguyhh6tgftrt7tg.su> (114.114.114.114), with an attachment named bfsvc.exe. I had already verified the attachment's SHA256 hash as malicious in the Pyramid of Pain activity: 54e6ea47eb04634d3e87fd7787e2136ccfbcc80ade34f246a12cf93bab527f6b.
 
 ## Task
 

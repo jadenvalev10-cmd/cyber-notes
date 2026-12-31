@@ -1,6 +1,6 @@
 # Analyze Your First Packet with Wireshark
 
-Google Cybersecurity Certificate activity, 2026-11-17
+Practice activity from the Google Cybersecurity Certificate, 2026-11-17
 
 ## Situation
 

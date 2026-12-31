@@ -1,10 +1,10 @@
 # Apply Filters to SQL Queries
 
-Google Cybersecurity Certificate activity
+Practice activity from the Google Cybersecurity Certificate
 
 ## Situation
 
-I'm a security analyst at an organization that's working to make its systems more secure. I had two things to look into: suspicious login activity in the `log_in_attempts` table, and which employee machines in the `employees` table needed security updates.
+In this scenario, an organization is trying to make its systems more secure. I had two things to look into: suspicious login activity in the `log_in_attempts` table, and which employee machines in the `employees` table needed security updates.
 
 ## Task
 

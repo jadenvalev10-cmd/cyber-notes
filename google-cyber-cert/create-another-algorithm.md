@@ -1,10 +1,10 @@
 # Create Another Algorithm
 
-Google Cybersecurity Certificate activity (Automate Cybersecurity Tasks with Python), 2026-12-15
+Practice activity from the Google Cybersecurity Certificate (Automate Cybersecurity Tasks with Python), 2026-12-15
 
 ## Situation
 
-As a security analyst, I had a text file, `allow_list.txt`, that held the IP addresses allowed to access restricted content. Some of those addresses should no longer have access, and I had to remove them with Python instead of editing the file by hand.
+The lab gave me a text file, `allow_list.txt`, that held the IP addresses allowed to access restricted content. Some of those addresses should no longer have access, and I had to remove them with Python instead of editing the file by hand.
 
 ## Task
 

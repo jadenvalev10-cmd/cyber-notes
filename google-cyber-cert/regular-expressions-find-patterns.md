@@ -1,10 +1,10 @@
 # Use Regular Expressions to Find Patterns
 
-Google Cybersecurity Certificate activity (Automate Cybersecurity Tasks with Python), 2026-12-11
+Practice activity from the Google Cybersecurity Certificate (Automate Cybersecurity Tasks with Python), 2026-12-11
 
 ## Situation
 
-As a security analyst, I had two jobs. The first was to extract device IDs that start with "r15", which marks an operating system that needs an update. The second was to extract IP addresses from a login log that also contained some invalid ones, then compare them against a list of flagged addresses.
+This lab had two parts. The first was to extract device IDs that start with "r15", which marks an operating system that needs an update. The second was to extract IP addresses from a login log that also contained some invalid ones, then compare them against a list of flagged addresses.
 
 ## Task
 

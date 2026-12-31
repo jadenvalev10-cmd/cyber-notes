@@ -1,6 +1,6 @@
 # Assign Python Variables
 
-Google Cybersecurity Certificate activity (Automate Cybersecurity Tasks with Python), 2026-12-04
+Practice activity from the Google Cybersecurity Certificate (Automate Cybersecurity Tasks with Python), 2026-12-04
 
 ## Situation
 
@@ -25,7 +25,7 @@ Assign values to variables in a Jupyter notebook, check each variable's data typ
 
 ## Result
 
-I can now assign variables and check their types. Strings, lists, integers, and Booleans each showed up in a realistic login-tracking scenario. Comparing `login_attempts` to `max_logins` is the same idea as flagging a user who exceeds a login limit.
+I can assign variables and check their types. Strings, lists, integers, and Booleans each showed up in a realistic login-tracking scenario. Comparing `login_attempts` to `max_logins` is the same idea as flagging a user who exceeds a login limit.
 
 ## Key terms
 

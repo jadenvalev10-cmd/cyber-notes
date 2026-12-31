@@ -1,10 +1,10 @@
 # Filter a SQL Query
 
-Google Cybersecurity Certificate activity
+Practice activity from the Google Cybersecurity Certificate
 
 ## Situation
 
-I was a security analyst working in the `organization` database in MariaDB, using the `machines` and `employees` tables. Instead of reading whole tables, I needed to filter down to only the records that mattered.
+In this lab I worked in the `organization` database in MariaDB, using the `machines` and `employees` tables. Instead of reading whole tables, I needed to filter down to only the records that mattered.
 
 ## Task
 

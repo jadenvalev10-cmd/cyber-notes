@@ -1,6 +1,6 @@
 # Incident Report Analysis: ICMP Flood (DoS)
 
-Google Cybersecurity Certificate activity. I used the NIST Cybersecurity Framework (CSF) to write up a network incident.
+Practice activity from the Google Cybersecurity Certificate. I used the NIST Cybersecurity Framework (CSF) to write up a network incident.
 
 ## Situation
 
@@ -57,7 +57,7 @@ Use the NIST CSF to analyze the incident and build a plan for improving the comp
 
 ## Result
 
-The report ties this one incident to all five CSF functions. The root cause was a configuration gap, so Identify and Protect are about auditing and hardening firewalls. Detect makes sure a future flood gets noticed early, Respond covers how to contain and investigate it, and Recover covers getting services back in order. The main takeaway is that one unconfigured firewall was enough to take down the whole network, so regular configuration checks matter as much as the monitoring tools added afterward.
+The report ties this one incident to all five CSF functions. The root cause was a configuration gap, so Identify and Protect are about auditing and hardening firewalls. Detect makes sure a future flood gets noticed early, Respond covers how to contain and investigate it, and Recover covers getting services back in order. One unconfigured firewall was enough to take down the whole network, so regular configuration checks matter as much as the monitoring tools added afterward.
 
 ## Key terms
 

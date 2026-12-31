@@ -1,10 +1,10 @@
 # Define and Call a Function
 
-Google Cybersecurity Certificate activity (Automate Cybersecurity Tasks with Python)
+Practice activity from the Google Cybersecurity Certificate (Automate Cybersecurity Tasks with Python)
 
 ## Situation
 
-As a security analyst, I need to reuse Python code for repeat tasks, like showing a security alert and formatting a list of approved usernames.
+Security analysts reuse Python code for repeat tasks, like showing a security alert and formatting a list of approved usernames.
 
 ## Task
 

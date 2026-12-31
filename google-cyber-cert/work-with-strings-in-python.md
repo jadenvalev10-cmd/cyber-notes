@@ -1,10 +1,10 @@
 # Work with Strings in Python
 
-Google Cybersecurity Certificate activity (Automate Cybersecurity Tasks with Python), 2026-12-09
+Practice activity from the Google Cybersecurity Certificate (Automate Cybersecurity Tasks with Python), 2026-12-09
 
 ## Situation
 
-As a security analyst, I needed to update an employee ID, pull characters from a device ID and break a URL into its parts.
+In this lab I had to update an employee ID, pull characters from a device ID and break a URL into its parts.
 
 ## Task
 

@@ -1,6 +1,6 @@
 # Security Risk Assessment: Network Hardening
 
-Google Cybersecurity Certificate activity
+Practice activity from the Google Cybersecurity Certificate
 
 ## Situation
 

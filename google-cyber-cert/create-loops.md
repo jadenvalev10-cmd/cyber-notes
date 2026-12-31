@@ -1,10 +1,10 @@
 # Create Loops
 
-Google Cybersecurity Certificate activity (Automate Cybersecurity Tasks with Python)
+Practice activity from the Google Cybersecurity Certificate (Automate Cybersecurity Tasks with Python)
 
 ## Situation
 
-I was working as a security analyst writing Python to automate repetitive work: displaying connection failure messages, checking login attempt IPs against an allow list, and generating employee IDs for a Sales department.
+This lab used Python to automate repetitive security work: displaying connection failure messages, checking login attempt IPs against an allow list, and generating employee IDs for a Sales department.
 
 ## Task
 

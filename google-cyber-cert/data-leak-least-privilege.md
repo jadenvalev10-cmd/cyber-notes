@@ -1,10 +1,10 @@
 # Data Leak Worksheet: Least Privilege
 
-Google Cybersecurity Certificate activity
+Practice activity from the Google Cybersecurity Certificate
 
 ## Situation
 
-I worked for an educational technology company whose app helps teachers grade assignments automatically and handles data from schools, instructors, parents, and students. Internal business plans were leaked on social media. A sales manager had shared a folder of internal-only documents (an unannounced product, customer analytics, and promotional materials) with their team and never revoked access. During a video call, a sales representative meant to send a business partner a link to the promotional materials but sent the link to the whole folder. The partner posted it on their company's social media page.
+The scenario is about an educational technology company whose app helps teachers grade assignments automatically and handles data from schools, instructors, parents, and students. Internal business plans were leaked on social media. A sales manager had shared a folder of internal-only documents (an unannounced product, customer analytics, and promotional materials) with their team and never revoked access. During a video call, a sales representative meant to send a business partner a link to the promotional materials but sent the link to the whole folder. The partner posted it on their company's social media page.
 
 ## Task
 

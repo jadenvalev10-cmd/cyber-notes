@@ -1,10 +1,10 @@
 # Add and Manage Users with Linux Commands
 
-Google Cybersecurity Certificate activity
+Practice activity from the Google Cybersecurity Certificate
 
 ## Situation
 
-I was working as a security analyst in a Linux lab where I needed to manage user accounts. Controlling who has an account, and what that account can reach, is a basic part of authorization. Accounts that are no longer needed are a risk if they stay around.
+This lab was about managing user accounts in Linux. Controlling who has an account, and what that account can reach, is a basic part of authorization. Accounts that are no longer needed are a risk if they stay around.
 
 ## Task
 
@@ -26,7 +26,7 @@ Go through the life of a user account: add a user, change their group, give them
 
 ## Result
 
-I added, modified, and removed a user account from the command line and checked each change along the way. The main takeaway is that removing a user is not just deleting the account. Leftover groups and files they own still need attention so stale access does not stick around.
+I added, modified, and removed a user account from the command line and checked each change along the way. Removing a user takes more than deleting the account. Leftover groups and files they own still need attention so stale access does not stick around.
 
 ## Key terms
 

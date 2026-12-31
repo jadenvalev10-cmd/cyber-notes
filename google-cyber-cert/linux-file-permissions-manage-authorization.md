@@ -1,10 +1,10 @@
 l# Linux File Permissions: Manage Authorization
 
-Google Cybersecurity Certificate activity
+Practice activity from the Google Cybersecurity Certificate
 
 ## Situation
 
-I'm a security professional at a large organization, working mostly with the research team. Part of my job is making sure users only have the permissions they need. The files in the projects directory belonged to researcher2, and I had to check whether their permissions matched the access they should actually allow.
+In this scenario I support a research team and make sure users only have the permissions they need. The files in the projects directory belonged to researcher2, and I had to check whether their permissions matched the access they should actually allow.
 
 ## Task
 

@@ -1,10 +1,10 @@
 # Pyramid of Pain: Analyzing a Malicious File with VirusTotal
 
-Google Cybersecurity Certificate activity
+Practice activity from the Google Cybersecurity Certificate
 
 ## Situation
 
-I'm a level one SOC analyst at a financial services company. An alert came in about a suspicious file on an employee's computer. The employee got an email with a password-protected spreadsheet, opened it using the password from the email, and a malicious payload ran. Multiple unauthorized executable files were created, and the intrusion detection system alerted the SOC about five minutes later. I had the SHA256 hash of the file: `54e6ea47eb04634d3e87fd7787e2136ccfbcc80ade34f246a12cf93bab527f6b`.
+In this scenario I play a level one SOC analyst at a financial services company. An alert came in about a suspicious file on an employee's computer. The employee got an email with a password-protected spreadsheet, opened it using the password from the email, and a malicious payload ran. Multiple unauthorized executable files were created, and the intrusion detection system alerted the SOC about five minutes later. I had the SHA256 hash of the file: `54e6ea47eb04634d3e87fd7787e2136ccfbcc80ade34f246a12cf93bab527f6b`.
 
 ## Task
 

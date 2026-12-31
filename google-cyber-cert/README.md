@@ -1,5 +1,5 @@
 # Google Cybersecurity Certificate
 
-Portfolio activities completed as part of the Google Cybersecurity Professional Certificate on Coursera. I finished the certificate in December 2026.
+Activities and labs from the Google Cybersecurity Certificate on Coursera, which I finished in December 2026. The companies and incidents are practice scenarios.
 
-See the [main README](../README.md) for an index of activities.
+The [main README](../README.md) has the full list.

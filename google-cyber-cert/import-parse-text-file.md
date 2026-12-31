@@ -1,10 +1,10 @@
 # Import and Parse a Text File
 
-Google Cybersecurity Certificate activity (Automate Cybersecurity Tasks with Python), 2026-12-14
+Practice activity from the Google Cybersecurity Certificate (Automate Cybersecurity Tasks with Python), 2026-12-14
 
 ## Situation
 
-As a security analyst, I needed to prepare a login log for analysis and record which IP addresses are allowed to access restricted information.
+In this lab I had to prepare a login log for analysis and record which IP addresses are allowed to access restricted information.
 
 ## Task
 

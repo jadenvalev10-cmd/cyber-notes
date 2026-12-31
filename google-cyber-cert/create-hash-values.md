@@ -1,10 +1,10 @@
 # Create Hash Values
 
-Google Cybersecurity Certificate activity
+Practice activity from the Google Cybersecurity Certificate
 
 ## Situation
 
-I was working as a security analyst in a Linux lab where I needed to figure out whether two files were really the same. I was logged in as the user analyst in /home/analyst, which held two files, file1.txt and file2.txt. When I looked at them they seemed to contain the same data, but I couldn't trust my eyes alone, since a single changed character can turn a legitimate file into a malicious copy.
+In this Linux lab I had to figure out whether two files were really the same. I was logged in as the user analyst in /home/analyst, which held two files, file1.txt and file2.txt. When I looked at them they seemed to contain the same data, but I couldn't trust my eyes alone, since a single changed character can turn a legitimate file into a malicious copy.
 
 ## Task
 
@@ -21,7 +21,7 @@ Use Linux commands to display both files, generate a hash for each one, and comp
 
 ## Result
 
-The two files looked identical with `cat`, but their SHA-256 hashes did not match, so file1.txt and file2.txt are not the same file. Something in them is different, even if it's too small to see (an extra space or one changed character, for example). This showed me that hashing is a reliable way to check data integrity, and that a hash comparison catches changes a visual check can miss.
+The two files looked identical with `cat`, but their SHA-256 hashes did not match, so file1.txt and file2.txt are not the same file. Something in them is different, even if it's too small to see (an extra space or one changed character, for example). A hash comparison catches changes a visual check can miss.
 
 ## Key terms
 

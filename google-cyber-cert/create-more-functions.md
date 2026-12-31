@@ -1,10 +1,10 @@
 # Create More Functions
 
-Google Cybersecurity Certificate activity (Automate Cybersecurity Tasks with Python)
+Practice activity from the Google Cybersecurity Certificate (Automate Cybersecurity Tasks with Python)
 
 ## Situation
 
-I'm a security analyst working with a list of failed login attempts per month (Jan to Dec): 119, 101, 99, 91, 92, 105, 108, 85, 88, 90, 264, 223. I needed to spot patterns that could mean malicious activity. I also needed a function that compares a user's logins today to their average.
+The lab gave me a list of failed login attempts per month (Jan to Dec): 119, 101, 99, 91, 92, 105, 108, 85, 88, 90, 264, 223. I needed to spot patterns that could mean malicious activity. I also needed a function that compares a user's logins today to their average.
 
 ## Task
 
@@ -23,7 +23,7 @@ Use built-in Python functions to examine the list. Then build and expand a funct
 
 ## Result
 
-I now have a reusable function that reports a user's logins today, their average, and the ratio between them, and returns the ratio so other code can act on it.
+I ended up with a reusable function that reports a user's logins today, their average, and the ratio between them, and returns the ratio so other code can act on it.
 
 ## Key terms
 

@@ -1,10 +1,10 @@
 # PASTA Threat Model: Sneaker App
 
-Google Cybersecurity Certificate activity
+Practice activity from the Google Cybersecurity Certificate
 
 ## Situation
 
-I'm on the security team at a company for sneaker enthusiasts and collectors. The business is about to launch a mobile app that lets customers buy and sell shoes. Before launch, I needed to work out whether the app was safe to release, so I threat modeled it with PASTA (Process of Attack Simulation and Threat Analysis), a seven-stage framework for assessing the risk profile of a new application.
+In this scenario I'm on the security team at a company for sneaker enthusiasts and collectors. The business is about to launch a mobile app that lets customers buy and sell shoes. Before launch, I needed to work out whether the app was safe to release, so I threat modeled it with PASTA (Process of Attack Simulation and Threat Analysis), a seven-stage framework for assessing the risk profile of a new application.
 
 ## Task
 

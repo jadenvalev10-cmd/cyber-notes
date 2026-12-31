@@ -1,6 +1,6 @@
 # Cybersecurity Incident Report: Network Traffic Analysis (SYN Flood)
 
-Google Cybersecurity Certificate activity
+Practice activity from the Google Cybersecurity Certificate
 
 ## Situation
 

@@ -1,6 +1,6 @@
 # Create a Conditional Statement
 
-Google Cybersecurity Certificate activity (Automate Cybersecurity Tasks with Python)
+Practice activity from the Google Cybersecurity Certificate (Automate Cybersecurity Tasks with Python)
 
 ## Situation
 
@@ -25,7 +25,7 @@ Use Python conditional statements (`if`, `elif`, `else`) and the `or`, `and`, an
 
 ## Result
 
-I can now build conditional logic that makes a decision from one or more conditions. `and` means both must be true, `or` means either one is enough, and `in` checks whether a value is in a list. This kind of logic can automate access checks and login monitoring instead of reviewing each case by hand.
+I can build conditional logic that makes a decision from one or more conditions. `and` means both must be true, `or` means either one is enough, and `in` checks whether a value is in a list. This kind of logic can automate access checks and login monitoring instead of reviewing each case by hand.
 
 ## Key terms
 
